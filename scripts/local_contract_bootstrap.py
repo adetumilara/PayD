@@ -21,6 +21,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
 
+import utils.transport
+import utils.session
 CONTRACT_ID_PATTERN = re.compile(r"\bC[A-Z0-9]{55}\b")
 
 
